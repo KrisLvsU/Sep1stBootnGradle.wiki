@@ -1,0 +1,1 @@
+and on 1st commit was the graddle project and the 2nd was to change to maven project
